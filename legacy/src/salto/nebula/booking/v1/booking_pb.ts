@@ -8,6 +8,7 @@ import { FieldMask, Message, proto3, Timestamp } from "@bufbuild/protobuf";
 
 /**
  * The booking object
+ *
  * Represents a booking resource that contains the contractual details of a stay,
  * decoupled from the physical state of the booked asset.
  *
@@ -618,6 +619,8 @@ export class CheckOutBookingRequest extends Message<CheckOutBookingRequest> {
 }
 
 /**
+ * The booking user object
+ *
  * The BookingUser resource represents a user associated with a booking.
  *
  * @generated from message salto.nebula.booking.v1.BookingUser
