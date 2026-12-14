@@ -16,6 +16,7 @@ export const file_salto_nebula_booking_v1_booking: GenFile = /*@__PURE__*/
 
 /**
  * The booking object
+ *
  * Represents a booking resource that contains the contractual details of a stay,
  * decoupled from the physical state of the booked asset.
  *
@@ -410,6 +411,8 @@ export const CheckOutBookingRequestSchema: GenMessage<CheckOutBookingRequest> = 
   messageDesc(file_salto_nebula_booking_v1_booking, 8);
 
 /**
+ * The booking user object
+ *
  * The BookingUser resource represents a user associated with a booking.
  *
  * @generated from message salto.nebula.booking.v1.BookingUser
