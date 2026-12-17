@@ -958,7 +958,9 @@ export type ListUsersRequest = Message<"salto.nebula.user.v1.ListUsersRequest"> 
   pageToken: string;
 
   /**
-   * A filter that chooses which users to return.
+   * A filter that chooses which users to return. For example:
+   * `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+   * activation time is after the specified RFC 3339 timestamp.
    *
    * @generated from field: string filter = 4;
    */
